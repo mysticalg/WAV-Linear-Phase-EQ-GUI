@@ -168,3 +168,5 @@ Recommended Stripe webhook:
 - Event: `checkout.session.completed`
 
 The server creates a Stripe Checkout Session for `£29.99`, binds the purchase to the app installation ID, and shows the signed unlock code on the success page after payment.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
